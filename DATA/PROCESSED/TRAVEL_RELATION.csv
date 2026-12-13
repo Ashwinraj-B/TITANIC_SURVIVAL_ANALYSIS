@@ -1,0 +1,892 @@
+ticket_class,fare,embarked_port,deck,fare_group,survival_status
+3,7.25,Southampton,Unknown,Low,Died
+1,71.2833,Cherbourg,C,Very High,Survived
+3,7.925,Southampton,Unknown,Medium,Survived
+1,53.1,Southampton,C,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,8.4583,Queenstown,Unknown,Medium,Died
+1,51.8625,Southampton,E,Very High,Died
+3,21.075,Southampton,Unknown,High,Died
+3,11.1333,Southampton,Unknown,Medium,Survived
+2,30.0708,Cherbourg,Unknown,High,Survived
+3,16.7,Southampton,G,High,Survived
+1,26.55,Southampton,C,High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,31.275,Southampton,Unknown,Very High,Died
+3,7.8542,Southampton,Unknown,Low,Died
+2,16.0,Southampton,Unknown,High,Survived
+3,29.125,Queenstown,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+3,18.0,Southampton,Unknown,High,Died
+3,7.225,Cherbourg,Unknown,Low,Survived
+2,26.0,Southampton,Unknown,High,Died
+2,13.0,Southampton,D,Medium,Survived
+3,8.0292,Queenstown,Unknown,Medium,Survived
+1,35.5,Southampton,A,Very High,Survived
+3,21.075,Southampton,Unknown,High,Died
+3,31.3875,Southampton,Unknown,Very High,Survived
+3,7.225,Cherbourg,Unknown,Low,Died
+1,263.0,Southampton,C,Very High,Died
+3,7.8792,Queenstown,Unknown,Low,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,27.7208,Cherbourg,Unknown,High,Died
+1,146.5208,Cherbourg,B,Very High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+1,82.1708,Cherbourg,Unknown,Very High,Died
+1,52.0,Southampton,Unknown,Very High,Died
+3,7.2292,Cherbourg,Unknown,Low,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,18.0,Southampton,Unknown,High,Died
+3,11.2417,Cherbourg,Unknown,Medium,Survived
+3,9.475,Southampton,Unknown,Medium,Died
+2,21.0,Southampton,Unknown,High,Died
+3,7.8958,Cherbourg,Unknown,Low,Died
+2,41.5792,Cherbourg,Unknown,Very High,Survived
+3,7.8792,Queenstown,Unknown,Low,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,15.5,Queenstown,Unknown,High,Died
+3,7.75,Queenstown,Unknown,Low,Survived
+3,21.6792,Cherbourg,Unknown,High,Died
+3,17.8,Southampton,Unknown,High,Died
+3,39.6875,Southampton,Unknown,Very High,Died
+3,7.8,Southampton,Unknown,Low,Died
+1,76.7292,Cherbourg,D,Very High,Survived
+2,26.0,Southampton,Unknown,High,Survived
+1,61.9792,Cherbourg,B,Very High,Died
+1,35.5,Southampton,C,Very High,Survived
+2,10.5,Southampton,Unknown,Medium,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+2,27.75,Southampton,Unknown,High,Survived
+3,46.9,Southampton,Unknown,Very High,Died
+3,7.2292,Cherbourg,Unknown,Low,Died
+1,80.0,Southampton,B,Very High,Survived
+1,83.475,Southampton,C,Very High,Died
+3,27.9,Southampton,Unknown,High,Died
+1,27.7208,Cherbourg,Unknown,High,Died
+3,15.2458,Cherbourg,Unknown,High,Survived
+2,10.5,Southampton,F,Medium,Survived
+3,8.1583,Southampton,Unknown,Medium,Died
+3,7.925,Southampton,Unknown,Medium,Survived
+3,8.6625,Southampton,Unknown,Medium,Died
+2,10.5,Southampton,Unknown,Medium,Died
+3,46.9,Southampton,Unknown,Very High,Died
+2,73.5,Southampton,Unknown,Very High,Died
+3,14.4542,Cherbourg,Unknown,Medium,Died
+3,56.4958,Southampton,Unknown,Very High,Survived
+3,7.65,Southampton,F,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+2,29.0,Southampton,Unknown,High,Survived
+3,12.475,Southampton,Unknown,Medium,Survived
+3,9.0,Southampton,Unknown,Medium,Died
+3,9.5,Southampton,Unknown,Medium,Survived
+3,7.7875,Queenstown,Unknown,Low,Survived
+1,47.1,Southampton,Unknown,Very High,Died
+2,10.5,Southampton,Unknown,Medium,Survived
+3,15.85,Southampton,Unknown,High,Survived
+3,34.375,Southampton,Unknown,Very High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,263.0,Southampton,C,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.8542,Southampton,Unknown,Low,Died
+1,61.175,Southampton,E,Very High,Died
+3,20.575,Southampton,Unknown,High,Died
+3,7.25,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,34.6542,Cherbourg,A,Very High,Died
+1,63.3583,Cherbourg,D,Very High,Survived
+2,23.0,Southampton,Unknown,High,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,77.2875,Southampton,D,Very High,Died
+3,8.6542,Southampton,Unknown,Medium,Died
+3,7.925,Southampton,Unknown,Medium,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.65,Southampton,Unknown,Low,Survived
+3,7.775,Southampton,Unknown,Low,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+3,24.15,Queenstown,Unknown,High,Survived
+1,52.0,Southampton,C,Very High,Died
+3,14.4542,Cherbourg,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,9.825,Southampton,Unknown,Medium,Died
+3,14.4583,Cherbourg,Unknown,High,Died
+3,7.925,Southampton,Unknown,Medium,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,21.0,Southampton,Unknown,High,Died
+1,247.5208,Cherbourg,B,Very High,Died
+3,31.275,Southampton,Unknown,Very High,Died
+2,73.5,Southampton,Unknown,Very High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+2,30.0708,Cherbourg,Unknown,High,Died
+2,13.0,Southampton,E,Medium,Survived
+1,77.2875,Southampton,D,Very High,Died
+3,11.2417,Cherbourg,Unknown,Medium,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,7.1417,Southampton,Unknown,Low,Survived
+3,22.3583,Cherbourg,F,High,Survived
+3,6.975,Southampton,Unknown,Low,Died
+3,7.8958,Cherbourg,Unknown,Low,Died
+3,7.05,Southampton,Unknown,Low,Died
+3,14.5,Southampton,Unknown,High,Died
+2,26.0,Southampton,Unknown,High,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+2,15.0458,Cherbourg,Unknown,High,Died
+1,26.2833,Southampton,D,High,Survived
+1,53.1,Southampton,C,Very High,Died
+3,9.2167,Southampton,Unknown,Medium,Died
+1,79.2,Cherbourg,B,Very High,Died
+3,15.2458,Cherbourg,Unknown,High,Died
+3,7.75,Southampton,Unknown,Low,Survived
+3,15.85,Southampton,Unknown,High,Survived
+3,6.75,Queenstown,Unknown,Low,Died
+2,11.5,Southampton,Unknown,Medium,Died
+2,36.75,Southampton,Unknown,Very High,Died
+3,7.7958,Southampton,Unknown,Low,Survived
+3,34.375,Southampton,Unknown,Very High,Died
+2,26.0,Southampton,F,High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,12.525,Southampton,Unknown,Medium,Died
+1,66.6,Southampton,C,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,14.5,Southampton,Unknown,High,Died
+3,7.3125,Southampton,Unknown,Low,Died
+1,61.3792,Cherbourg,Unknown,Very High,Died
+3,7.7333,Queenstown,Unknown,Low,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+3,69.55,Southampton,Unknown,Very High,Died
+3,16.1,Southampton,Unknown,High,Died
+2,15.75,Southampton,Unknown,High,Survived
+3,7.775,Southampton,Unknown,Low,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+3,39.6875,Southampton,Unknown,Very High,Died
+3,20.525,Southampton,Unknown,High,Survived
+1,55.0,Southampton,E,Very High,Survived
+3,27.9,Southampton,Unknown,High,Died
+1,25.925,Southampton,Unknown,High,Died
+3,56.4958,Southampton,Unknown,Very High,Died
+1,33.5,Southampton,B,Very High,Died
+3,29.125,Queenstown,Unknown,High,Died
+3,11.1333,Southampton,Unknown,Medium,Survived
+3,7.925,Southampton,Unknown,Medium,Died
+1,30.6958,Cherbourg,A,High,Died
+3,7.8542,Southampton,Unknown,Low,Died
+3,25.4667,Southampton,Unknown,High,Died
+1,28.7125,Cherbourg,C,High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,0.0,Southampton,Unknown,Low,Died
+3,69.55,Southampton,Unknown,Very High,Died
+2,15.05,Cherbourg,Unknown,High,Died
+3,31.3875,Southampton,Unknown,Very High,Died
+2,39.0,Southampton,F,Very High,Survived
+3,22.025,Southampton,Unknown,High,Survived
+1,50.0,Southampton,A,Very High,Died
+3,15.5,Queenstown,Unknown,High,Survived
+1,26.55,Southampton,Unknown,High,Survived
+3,15.5,Queenstown,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+3,7.8542,Southampton,Unknown,Low,Survived
+2,26.0,Southampton,F,High,Survived
+1,27.7208,Cherbourg,B,High,Survived
+1,146.5208,Cherbourg,B,Very High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,8.4042,Southampton,Unknown,Medium,Died
+3,7.75,Queenstown,Unknown,Low,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+3,9.5,Southampton,Unknown,Medium,Died
+3,69.55,Southampton,Unknown,Very High,Died
+3,6.4958,Southampton,Unknown,Low,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Survived
+3,10.4625,Southampton,G,Medium,Died
+3,15.85,Southampton,Unknown,High,Died
+3,18.7875,Cherbourg,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+1,31.0,Cherbourg,A,High,Survived
+3,7.05,Southampton,Unknown,Low,Died
+2,21.0,Southampton,Unknown,High,Survived
+3,7.25,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,7.75,Queenstown,Unknown,Low,Died
+1,113.275,Cherbourg,D,Very High,Survived
+3,7.925,Southampton,Unknown,Medium,Survived
+2,27.0,Southampton,Unknown,High,Died
+1,76.2917,Cherbourg,D,Very High,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,90.0,Southampton,C,Very High,Survived
+3,9.35,Southampton,Unknown,Medium,Died
+2,10.5,Southampton,Unknown,Medium,Survived
+3,7.25,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,25.4667,Southampton,Unknown,High,Died
+1,83.475,Southampton,C,Very High,Survived
+3,7.775,Southampton,Unknown,Low,Died
+2,13.5,Southampton,Unknown,Medium,Died
+3,31.3875,Southampton,Unknown,Very High,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+3,7.55,Southampton,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Died
+2,26.25,Southampton,Unknown,High,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+2,12.275,Southampton,Unknown,Medium,Died
+3,14.4542,Cherbourg,Unknown,Medium,Died
+3,15.5,Queenstown,Unknown,High,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+3,7.125,Southampton,Unknown,Low,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+1,90.0,Queenstown,C,Very High,Died
+3,7.775,Southampton,Unknown,Low,Died
+2,14.5,Southampton,Unknown,High,Survived
+1,52.5542,Southampton,D,Very High,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,7.25,Southampton,Unknown,Low,Died
+3,10.4625,Southampton,G,Medium,Died
+1,26.55,Southampton,C,High,Died
+3,16.1,Southampton,Unknown,High,Died
+3,20.2125,Southampton,Unknown,High,Died
+3,15.2458,Cherbourg,Unknown,High,Survived
+1,79.2,Cherbourg,Unknown,Very High,Survived
+1,86.5,Southampton,B,Very High,Survived
+1,512.3292,Cherbourg,Unknown,Very High,Survived
+2,26.0,Southampton,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,31.3875,Southampton,Unknown,Very High,Survived
+1,79.65,Southampton,E,Very High,Died
+1,0.0,Southampton,B,Low,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,10.5,Southampton,Unknown,Medium,Died
+3,39.6875,Southampton,Unknown,Very High,Died
+3,7.775,Southampton,Unknown,Low,Survived
+1,153.4625,Southampton,C,Very High,Survived
+1,135.6333,Southampton,C,Very High,Survived
+1,31.0,Southampton,Unknown,High,Died
+3,0.0,Southampton,Unknown,Low,Survived
+2,19.5,Southampton,Unknown,High,Survived
+1,29.7,Cherbourg,C,High,Died
+3,7.75,Queenstown,Unknown,Low,Survived
+1,77.9583,Southampton,D,Very High,Survived
+3,7.75,Southampton,Unknown,Low,Died
+2,0.0,Southampton,Unknown,Low,Died
+3,29.125,Queenstown,Unknown,High,Died
+3,20.25,Southampton,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,7.8542,Southampton,Unknown,Low,Died
+3,9.5,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Survived
+1,26.0,Southampton,A,High,Died
+3,8.6625,Cherbourg,Unknown,Medium,Died
+3,9.5,Southampton,Unknown,Medium,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+1,78.85,Southampton,Unknown,Very High,Survived
+1,91.0792,Cherbourg,B,Very High,Survived
+2,12.875,Cherbourg,D,Medium,Died
+3,8.85,Southampton,Unknown,Medium,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,27.7208,Cherbourg,Unknown,High,Died
+3,7.2292,Cherbourg,Unknown,Low,Died
+1,151.55,Southampton,C,Very High,Died
+1,30.5,Southampton,C,High,Survived
+1,247.5208,Cherbourg,B,Very High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+3,23.25,Queenstown,Unknown,High,Survived
+3,0.0,Southampton,Unknown,Low,Died
+2,12.35,Queenstown,E,Medium,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+1,151.55,Southampton,C,Very High,Survived
+1,110.8833,Cherbourg,Unknown,Very High,Survived
+1,108.9,Cherbourg,C,Very High,Survived
+2,24.0,Cherbourg,Unknown,High,Died
+1,56.9292,Cherbourg,E,Very High,Survived
+1,83.1583,Cherbourg,C,Very High,Survived
+1,262.375,Cherbourg,B,Very High,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,26.25,Southampton,Unknown,High,Died
+3,7.8542,Southampton,Unknown,Low,Survived
+2,26.0,Southampton,Unknown,High,Survived
+2,14.0,Southampton,Unknown,Medium,Died
+1,164.8667,Southampton,C,Very High,Survived
+1,134.5,Cherbourg,E,Very High,Survived
+3,7.25,Southampton,Unknown,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,12.35,Queenstown,Unknown,Medium,Survived
+2,29.0,Southampton,Unknown,High,Survived
+3,69.55,Southampton,Unknown,Very High,Died
+1,135.6333,Cherbourg,C,Very High,Survived
+3,6.2375,Southampton,Unknown,Low,Died
+2,13.0,Southampton,D,Medium,Survived
+3,20.525,Southampton,Unknown,High,Survived
+1,57.9792,Cherbourg,B,Very High,Survived
+3,23.25,Queenstown,Unknown,High,Survived
+1,28.5,Southampton,C,High,Died
+1,153.4625,Southampton,C,Very High,Died
+3,18.0,Southampton,Unknown,High,Died
+1,133.65,Southampton,Unknown,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,66.6,Southampton,C,Very High,Died
+1,134.5,Cherbourg,E,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Survived
+1,35.5,Southampton,T,Very High,Died
+2,26.0,Southampton,F,High,Survived
+1,263.0,Southampton,C,Very High,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,F,Medium,Survived
+2,13.0,Southampton,Unknown,Medium,Survived
+3,16.1,Southampton,Unknown,High,Survived
+3,15.9,Southampton,Unknown,High,Survived
+3,8.6625,Southampton,Unknown,Medium,Died
+3,9.225,Southampton,Unknown,Medium,Died
+1,35.0,Southampton,C,Very High,Died
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,17.8,Southampton,Unknown,High,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+3,9.5,Southampton,Unknown,Medium,Died
+1,55.0,Southampton,E,Very High,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+3,7.8792,Queenstown,Unknown,Low,Survived
+3,7.8792,Queenstown,Unknown,Low,Survived
+3,27.9,Southampton,Unknown,High,Died
+2,27.7208,Cherbourg,Unknown,High,Died
+3,14.4542,Cherbourg,Unknown,Medium,Died
+3,7.05,Southampton,Unknown,Low,Died
+3,15.5,Queenstown,Unknown,High,Died
+3,7.25,Southampton,Unknown,Low,Died
+1,75.25,Cherbourg,D,Very High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+1,69.3,Cherbourg,B,Very High,Survived
+1,55.4417,Cherbourg,E,Very High,Survived
+3,6.4958,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,135.6333,Cherbourg,Unknown,Very High,Died
+3,21.075,Southampton,Unknown,High,Died
+1,82.1708,Cherbourg,Unknown,Very High,Survived
+3,7.25,Southampton,Unknown,Low,Survived
+1,211.5,Cherbourg,C,Very High,Died
+3,4.0125,Cherbourg,Unknown,Low,Died
+3,7.775,Southampton,Unknown,Low,Died
+1,227.525,Cherbourg,Unknown,Very High,Survived
+3,15.7417,Cherbourg,Unknown,High,Survived
+3,7.925,Southampton,Unknown,Medium,Died
+1,52.0,Southampton,Unknown,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+2,73.5,Southampton,Unknown,Very High,Died
+3,46.9,Southampton,Unknown,Very High,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+3,7.7292,Queenstown,Unknown,Low,Died
+2,12.0,Cherbourg,Unknown,Medium,Survived
+1,120.0,Southampton,B,Very High,Survived
+3,7.7958,Southampton,Unknown,Low,Survived
+3,7.925,Southampton,Unknown,Medium,Died
+1,113.275,Cherbourg,D,Very High,Survived
+3,16.7,Southampton,G,High,Survived
+3,7.7958,Southampton,Unknown,Low,Died
+3,7.8542,Southampton,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Died
+2,10.5,Southampton,Unknown,Medium,Died
+2,12.65,Southampton,Unknown,Medium,Survived
+3,7.925,Southampton,Unknown,Medium,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,9.825,Southampton,Unknown,Medium,Died
+3,15.85,Southampton,Unknown,High,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+2,21.0,Southampton,Unknown,High,Died
+3,7.75,Southampton,Unknown,Low,Died
+2,18.75,Southampton,Unknown,High,Survived
+3,7.775,Southampton,Unknown,Low,Died
+3,25.4667,Southampton,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,6.8583,Queenstown,Unknown,Low,Died
+1,90.0,Queenstown,C,Very High,Survived
+2,0.0,Southampton,Unknown,Low,Died
+3,7.925,Southampton,Unknown,Medium,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+2,32.5,Southampton,Unknown,Very High,Survived
+2,13.0,Southampton,Unknown,Medium,Survived
+2,13.0,Southampton,Unknown,Medium,Died
+3,24.15,Southampton,Unknown,High,Died
+3,7.8958,Cherbourg,Unknown,Low,Died
+3,7.7333,Queenstown,Unknown,Low,Died
+3,7.875,Southampton,Unknown,Low,Died
+3,14.4,Southampton,Unknown,Medium,Died
+3,20.2125,Southampton,Unknown,High,Died
+3,7.25,Southampton,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Survived
+2,26.0,Southampton,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,8.05,Southampton,E,Medium,Survived
+1,26.55,Southampton,C,High,Survived
+3,16.1,Southampton,Unknown,High,Survived
+2,26.0,Southampton,Unknown,High,Survived
+3,7.125,Southampton,Unknown,Low,Died
+1,55.9,Southampton,E,Very High,Died
+1,120.0,Southampton,B,Very High,Survived
+3,34.375,Southampton,Unknown,Very High,Died
+2,18.75,Southampton,Unknown,High,Survived
+1,263.0,Southampton,C,Very High,Died
+2,10.5,Southampton,Unknown,Medium,Died
+2,26.25,Southampton,Unknown,High,Survived
+3,9.5,Southampton,Unknown,Medium,Died
+3,7.775,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+3,8.1125,Southampton,Unknown,Medium,Survived
+1,81.8583,Southampton,A,Very High,Survived
+2,19.5,Southampton,Unknown,High,Survived
+1,26.55,Southampton,Unknown,High,Survived
+3,19.2583,Cherbourg,Unknown,High,Survived
+1,30.5,Southampton,C,High,Survived
+2,27.75,Southampton,Unknown,High,Died
+3,19.9667,Southampton,Unknown,High,Died
+1,27.75,Cherbourg,C,High,Died
+1,89.1042,Cherbourg,C,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.8958,Cherbourg,Unknown,Low,Survived
+1,26.55,Southampton,E,High,Died
+1,51.8625,Southampton,D,Very High,Survived
+2,10.5,Southampton,Unknown,Medium,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+1,26.55,Southampton,E,High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+1,38.5,Southampton,E,Very High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.05,Southampton,Unknown,Low,Died
+2,0.0,Southampton,Unknown,Low,Died
+1,26.55,Southampton,Unknown,High,Died
+3,7.725,Queenstown,Unknown,Low,Died
+3,19.2583,Cherbourg,Unknown,High,Survived
+3,7.25,Southampton,Unknown,Low,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+2,27.75,Southampton,Unknown,High,Survived
+2,13.7917,Cherbourg,D,Medium,Survived
+3,9.8375,Southampton,Unknown,Medium,Died
+1,52.0,Southampton,A,Very High,Died
+2,21.0,Southampton,Unknown,High,Died
+3,7.0458,Southampton,Unknown,Low,Died
+3,7.5208,Southampton,Unknown,Low,Died
+3,12.2875,Southampton,Unknown,Medium,Survived
+3,46.9,Southampton,Unknown,Very High,Died
+2,0.0,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,9.5875,Southampton,Unknown,Medium,Survived
+1,91.0792,Cherbourg,B,Very High,Survived
+3,25.4667,Southampton,Unknown,High,Died
+1,90.0,Southampton,C,Very High,Survived
+1,29.7,Cherbourg,B,High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,15.9,Southampton,Unknown,High,Survived
+3,19.9667,Southampton,Unknown,High,Died
+3,7.25,Southampton,Unknown,Low,Died
+1,30.5,Southampton,C,High,Died
+1,49.5042,Cherbourg,Unknown,Very High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,14.4583,Cherbourg,Unknown,High,Died
+1,78.2667,Cherbourg,D,Very High,Survived
+3,15.1,Southampton,Unknown,High,Died
+1,151.55,Southampton,C,Very High,Died
+3,7.7958,Southampton,Unknown,Low,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+3,7.75,Queenstown,Unknown,Low,Died
+3,7.6292,Queenstown,Unknown,Low,Died
+3,9.5875,Southampton,Unknown,Medium,Died
+1,86.5,Southampton,B,Very High,Survived
+1,108.9,Cherbourg,C,Very High,Died
+2,26.0,Southampton,Unknown,High,Survived
+1,26.55,Southampton,Unknown,High,Survived
+3,22.525,Southampton,Unknown,High,Died
+3,56.4958,Southampton,Unknown,Very High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+1,26.2875,Southampton,E,High,Survived
+1,59.4,Cherbourg,Unknown,Very High,Survived
+3,7.4958,Southampton,Unknown,Low,Died
+1,34.0208,Southampton,D,Very High,Died
+2,10.5,Southampton,F,Medium,Survived
+3,24.15,Queenstown,Unknown,High,Died
+2,26.0,Southampton,Unknown,High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,93.5,Southampton,B,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+1,57.9792,Cherbourg,B,Very High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,10.5,Southampton,Unknown,Medium,Survived
+1,221.7792,Southampton,C,Very High,Died
+3,7.925,Southampton,Unknown,Medium,Died
+2,11.5,Southampton,Unknown,Medium,Died
+2,26.0,Southampton,Unknown,High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,22.3583,Cherbourg,Unknown,High,Survived
+3,8.6625,Southampton,Unknown,Medium,Died
+2,26.25,Southampton,Unknown,High,Survived
+1,26.55,Southampton,B,High,Died
+1,106.425,Cherbourg,Unknown,Very High,Survived
+3,14.5,Southampton,Unknown,High,Died
+1,49.5,Cherbourg,B,Very High,Survived
+1,71.0,Southampton,B,Very High,Survived
+3,31.275,Southampton,Unknown,Very High,Died
+3,31.275,Southampton,Unknown,Very High,Died
+2,26.0,Southampton,Unknown,High,Survived
+1,106.425,Cherbourg,C,Very High,Died
+1,26.0,Southampton,Unknown,High,Died
+2,26.0,Southampton,Unknown,High,Survived
+2,13.8625,Cherbourg,Unknown,Medium,Survived
+3,20.525,Southampton,Unknown,High,Died
+2,36.75,Southampton,Unknown,Very High,Survived
+1,110.8833,Cherbourg,C,Very High,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,7.8292,Queenstown,Unknown,Low,Died
+3,7.225,Cherbourg,Unknown,Low,Survived
+3,7.775,Southampton,Unknown,Low,Survived
+1,26.55,Southampton,Unknown,High,Died
+1,39.6,Cherbourg,A,Very High,Survived
+1,227.525,Cherbourg,Unknown,Very High,Died
+1,79.65,Southampton,E,Very High,Survived
+3,17.4,Southampton,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,13.5,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,24.15,Southampton,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,21.075,Southampton,Unknown,High,Died
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,7.8542,Southampton,Unknown,Low,Survived
+2,10.5,Southampton,Unknown,Medium,Survived
+1,51.4792,Southampton,C,Very High,Survived
+1,26.3875,Southampton,E,High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,14.5,Southampton,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+1,55.9,Southampton,E,Very High,Survived
+3,14.4583,Cherbourg,Unknown,High,Died
+3,7.925,Southampton,Unknown,Medium,Survived
+2,30.0,Southampton,Unknown,High,Survived
+1,110.8833,Cherbourg,C,Very High,Survived
+2,26.0,Southampton,Unknown,High,Died
+1,40.125,Cherbourg,A,Very High,Died
+3,8.7125,Cherbourg,Unknown,Medium,Died
+1,79.65,Southampton,E,Very High,Survived
+2,15.0,Southampton,Unknown,High,Died
+1,79.2,Cherbourg,B,Very High,Survived
+3,8.05,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.125,Southampton,Unknown,Low,Died
+1,78.2667,Cherbourg,D,Very High,Survived
+3,7.25,Southampton,Unknown,Low,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Died
+3,24.15,Southampton,Unknown,High,Died
+2,33.0,Southampton,Unknown,Very High,Survived
+3,0.0,Southampton,Unknown,Low,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+1,56.9292,Cherbourg,A,Very High,Survived
+2,27.0,Southampton,Unknown,High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,42.4,Southampton,Unknown,Very High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,26.55,Cherbourg,Unknown,High,Survived
+3,15.55,Southampton,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,30.5,Southampton,Unknown,High,Survived
+2,41.5792,Cherbourg,Unknown,Very High,Survived
+1,153.4625,Southampton,C,Very High,Survived
+3,31.275,Southampton,Unknown,Very High,Died
+3,7.05,Southampton,Unknown,Low,Died
+3,15.5,Queenstown,Unknown,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+2,65.0,Southampton,Unknown,Very High,Survived
+3,14.4,Southampton,Unknown,Medium,Died
+3,16.1,Southampton,Unknown,High,Died
+2,39.0,Southampton,F,Very High,Survived
+2,10.5,Southampton,Unknown,Medium,Died
+3,14.4542,Cherbourg,Unknown,Medium,Died
+1,52.5542,Southampton,D,Very High,Survived
+3,15.7417,Cherbourg,Unknown,High,Survived
+3,7.8542,Southampton,Unknown,Low,Died
+3,16.1,Southampton,Unknown,High,Died
+1,32.3208,Southampton,D,Very High,Died
+2,12.35,Queenstown,Unknown,Medium,Died
+1,77.9583,Southampton,D,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.7333,Queenstown,Unknown,Low,Died
+1,30.0,Southampton,A,High,Survived
+3,7.0542,Southampton,Unknown,Low,Died
+1,30.5,Cherbourg,B,High,Survived
+1,0.0,Southampton,Unknown,Low,Died
+3,27.9,Southampton,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+3,7.925,Southampton,Unknown,Medium,Died
+2,26.25,Southampton,Unknown,High,Died
+3,39.6875,Southampton,Unknown,Very High,Died
+3,16.1,Southampton,Unknown,High,Died
+3,7.8542,Southampton,Unknown,Low,Died
+1,69.3,Cherbourg,B,Very High,Survived
+3,27.9,Southampton,Unknown,High,Died
+3,56.4958,Southampton,Unknown,Very High,Survived
+3,19.2583,Cherbourg,Unknown,High,Survived
+1,76.7292,Cherbourg,D,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,35.5,Cherbourg,A,Very High,Survived
+3,7.55,Southampton,Unknown,Low,Died
+3,7.55,Southampton,Unknown,Low,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+2,23.0,Southampton,Unknown,High,Survived
+3,8.4333,Southampton,Unknown,Medium,Died
+3,7.8292,Queenstown,Unknown,Low,Survived
+3,6.75,Queenstown,Unknown,Low,Died
+2,73.5,Southampton,Unknown,Very High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,15.5,Queenstown,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+1,113.275,Cherbourg,D,Very High,Died
+1,133.65,Southampton,Unknown,Very High,Survived
+3,7.225,Cherbourg,Unknown,Low,Died
+1,25.5875,Southampton,E,High,Died
+3,7.4958,Southampton,Unknown,Low,Died
+3,7.925,Southampton,Unknown,Medium,Survived
+2,73.5,Southampton,Unknown,Very High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,7.775,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,52.0,Southampton,C,Very High,Survived
+2,39.0,Southampton,Unknown,Very High,Survived
+1,52.0,Southampton,B,Very High,Died
+2,10.5,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+2,0.0,Southampton,Unknown,Low,Died
+3,7.775,Southampton,Unknown,Low,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,9.8417,Southampton,Unknown,Medium,Survived
+3,46.9,Southampton,Unknown,Very High,Died
+1,512.3292,Cherbourg,B,Very High,Survived
+3,8.1375,Queenstown,Unknown,Medium,Died
+1,76.7292,Cherbourg,D,Very High,Survived
+3,9.225,Southampton,Unknown,Medium,Died
+3,46.9,Southampton,Unknown,Very High,Died
+2,39.0,Southampton,Unknown,Very High,Died
+2,41.5792,Cherbourg,Unknown,Very High,Died
+3,39.6875,Southampton,Unknown,Very High,Died
+3,10.1708,Southampton,Unknown,Medium,Died
+3,7.7958,Southampton,Unknown,Low,Died
+1,211.3375,Southampton,B,Very High,Survived
+1,57.0,Southampton,B,Very High,Survived
+3,13.4167,Cherbourg,Unknown,Medium,Survived
+3,56.4958,Southampton,Unknown,Very High,Survived
+3,7.225,Cherbourg,Unknown,Low,Died
+1,26.55,Southampton,Unknown,High,Died
+2,13.5,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,7.7333,Queenstown,Unknown,Low,Survived
+1,110.8833,Cherbourg,C,Very High,Died
+3,7.65,Southampton,F,Low,Died
+1,227.525,Cherbourg,C,Very High,Survived
+1,26.2875,Southampton,E,High,Survived
+3,14.4542,Cherbourg,Unknown,Medium,Died
+3,7.7417,Queenstown,Unknown,Low,Died
+3,7.8542,Southampton,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Died
+2,13.5,Southampton,Unknown,Medium,Survived
+1,26.2875,Southampton,E,High,Survived
+1,151.55,Southampton,Unknown,Very High,Survived
+3,15.2458,Cherbourg,Unknown,High,Survived
+1,49.5042,Cherbourg,C,Very High,Survived
+1,26.55,Southampton,C,High,Died
+1,52.0,Southampton,C,Very High,Survived
+3,9.4833,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,7.65,Southampton,F,Low,Died
+1,227.525,Cherbourg,C,Very High,Survived
+2,10.5,Southampton,E,Medium,Survived
+3,15.5,Queenstown,Unknown,High,Died
+3,7.775,Southampton,Unknown,Low,Died
+2,33.0,Southampton,Unknown,Very High,Survived
+3,7.0542,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Died
+1,53.1,Southampton,E,Very High,Survived
+3,8.6625,Southampton,Unknown,Medium,Died
+2,21.0,Southampton,Unknown,High,Survived
+3,7.7375,Queenstown,Unknown,Low,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,7.925,Southampton,Unknown,Medium,Died
+1,211.3375,Southampton,B,Very High,Survived
+3,18.7875,Cherbourg,Unknown,High,Died
+2,0.0,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Died
+3,16.1,Southampton,Unknown,High,Died
+3,34.375,Southampton,Unknown,Very High,Died
+1,512.3292,Cherbourg,B,Very High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,30.0,Southampton,D,High,Survived
+1,78.85,Southampton,C,Very High,Died
+1,262.375,Cherbourg,B,Very High,Survived
+3,16.1,Southampton,Unknown,High,Died
+3,7.925,Southampton,Unknown,Medium,Survived
+1,71.0,Southampton,B,Very High,Died
+3,20.25,Southampton,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+1,53.1,Southampton,D,Very High,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,23.0,Southampton,Unknown,High,Survived
+3,12.475,Southampton,E,Medium,Survived
+3,9.5,Southampton,Unknown,Medium,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,65.0,Southampton,Unknown,Very High,Survived
+2,14.5,Southampton,Unknown,High,Survived
+3,7.7958,Southampton,Unknown,Low,Died
+2,11.5,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,86.5,Southampton,B,Very High,Survived
+3,14.5,Southampton,Unknown,High,Died
+3,7.125,Southampton,Unknown,Low,Died
+3,7.2292,Cherbourg,Unknown,Low,Survived
+1,120.0,Southampton,B,Very High,Survived
+3,7.775,Southampton,Unknown,Low,Died
+1,77.9583,Southampton,D,Very High,Survived
+1,39.6,Cherbourg,Unknown,Very High,Died
+3,7.75,Queenstown,Unknown,Low,Died
+3,24.15,Queenstown,Unknown,High,Died
+3,8.3625,Southampton,Unknown,Medium,Died
+3,9.5,Southampton,Unknown,Medium,Died
+3,7.8542,Southampton,Unknown,Low,Died
+2,10.5,Southampton,E,Medium,Died
+3,7.225,Cherbourg,Unknown,Low,Died
+2,23.0,Southampton,Unknown,High,Survived
+3,7.75,Southampton,Unknown,Low,Died
+3,7.75,Queenstown,F,Low,Died
+3,12.475,Southampton,Unknown,Medium,Survived
+3,7.7375,Queenstown,Unknown,Low,Died
+1,211.3375,Southampton,B,Very High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Survived
+1,57.0,Southampton,B,Very High,Survived
+1,30.0,Southampton,D,High,Died
+3,23.45,Southampton,Unknown,High,Died
+3,7.05,Southampton,Unknown,Low,Died
+3,7.25,Southampton,Unknown,Low,Died
+3,7.4958,Southampton,Unknown,Low,Survived
+3,29.125,Queenstown,Unknown,High,Died
+3,20.575,Southampton,Unknown,High,Survived
+1,79.2,Cherbourg,B,Very High,Died
+3,7.75,Queenstown,Unknown,Low,Died
+2,26.0,Southampton,Unknown,High,Died
+3,69.55,Southampton,Unknown,Very High,Died
+1,30.6958,Cherbourg,Unknown,High,Died
+3,7.8958,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+1,25.9292,Southampton,D,High,Survived
+3,8.6833,Southampton,Unknown,Medium,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,24.15,Southampton,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,26.25,Southampton,Unknown,High,Survived
+1,120.0,Southampton,B,Very High,Survived
+3,8.5167,Cherbourg,Unknown,Medium,Survived
+3,6.975,Southampton,Unknown,Low,Survived
+3,7.775,Southampton,Unknown,Low,Died
+1,0.0,Southampton,A,Low,Died
+3,7.775,Southampton,Unknown,Low,Died
+2,13.0,Southampton,Unknown,Medium,Died
+1,53.1,Southampton,E,Very High,Survived
+3,7.8875,Southampton,Unknown,Low,Died
+3,24.15,Southampton,Unknown,High,Died
+2,10.5,Southampton,Unknown,Medium,Died
+3,31.275,Southampton,Unknown,Very High,Died
+3,8.05,Southampton,Unknown,Medium,Died
+1,0.0,Southampton,B,Low,Died
+3,7.925,Southampton,Unknown,Medium,Died
+2,37.0042,Cherbourg,Unknown,Very High,Died
+3,6.45,Southampton,Unknown,Low,Died
+3,27.9,Southampton,Unknown,High,Died
+1,93.5,Southampton,B,Very High,Survived
+3,8.6625,Southampton,Unknown,Medium,Survived
+1,0.0,Southampton,Unknown,Low,Died
+3,12.475,Southampton,E,Medium,Survived
+3,39.6875,Southampton,Unknown,Very High,Died
+3,6.95,Queenstown,Unknown,Low,Died
+3,56.4958,Southampton,Unknown,Very High,Died
+2,37.0042,Cherbourg,Unknown,Very High,Survived
+3,7.75,Queenstown,Unknown,Low,Survived
+1,80.0,Southampton,B,Very High,Survived
+3,14.4542,Cherbourg,Unknown,Medium,Survived
+2,18.75,Southampton,Unknown,High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,7.8542,Southampton,Unknown,Low,Died
+3,8.3,Southampton,Unknown,Medium,Died
+1,83.1583,Cherbourg,E,Very High,Survived
+3,8.6625,Southampton,Unknown,Medium,Died
+3,8.05,Southampton,Unknown,Medium,Died
+3,56.4958,Southampton,Unknown,Very High,Survived
+1,29.7,Cherbourg,C,High,Survived
+3,7.925,Southampton,Unknown,Medium,Died
+2,10.5,Southampton,Unknown,Medium,Died
+1,31.0,Cherbourg,Unknown,High,Survived
+3,6.4375,Cherbourg,Unknown,Low,Died
+3,8.6625,Southampton,Unknown,Medium,Died
+3,7.55,Southampton,Unknown,Low,Died
+3,69.55,Southampton,Unknown,Very High,Died
+3,7.8958,Cherbourg,Unknown,Low,Died
+2,33.0,Southampton,Unknown,Very High,Died
+1,89.1042,Cherbourg,C,Very High,Survived
+3,31.275,Southampton,Unknown,Very High,Died
+3,7.775,Southampton,Unknown,Low,Died
+3,15.2458,Cherbourg,Unknown,High,Died
+1,39.4,Southampton,D,Very High,Survived
+2,26.0,Southampton,Unknown,High,Died
+3,9.35,Southampton,Unknown,Medium,Survived
+1,164.8667,Southampton,Unknown,Very High,Survived
+1,26.55,Southampton,E,High,Survived
+3,19.2583,Cherbourg,Unknown,High,Survived
+3,7.2292,Cherbourg,Unknown,Low,Died
+3,14.1083,Southampton,Unknown,Medium,Died
+2,11.5,Southampton,Unknown,Medium,Died
+1,25.9292,Southampton,D,High,Survived
+3,69.55,Southampton,Unknown,Very High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+2,13.0,Southampton,Unknown,Medium,Survived
+2,13.8583,Cherbourg,Unknown,Medium,Survived
+1,50.4958,Southampton,A,Very High,Died
+3,9.5,Southampton,Unknown,Medium,Died
+3,11.1333,Southampton,Unknown,Medium,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+1,52.5542,Southampton,D,Very High,Survived
+1,5.0,Southampton,B,Low,Died
+3,9.0,Southampton,Unknown,Medium,Died
+2,24.0,Cherbourg,Unknown,High,Survived
+3,7.225,Cherbourg,Unknown,Low,Survived
+3,9.8458,Southampton,Unknown,Medium,Died
+3,7.8958,Southampton,Unknown,Low,Died
+3,7.8958,Southampton,Unknown,Low,Died
+1,83.1583,Cherbourg,C,Very High,Survived
+2,26.0,Southampton,Unknown,High,Survived
+3,7.8958,Southampton,Unknown,Low,Died
+3,10.5167,Southampton,Unknown,Medium,Died
+2,10.5,Southampton,Unknown,Medium,Died
+3,7.05,Southampton,Unknown,Low,Died
+3,29.125,Queenstown,Unknown,High,Died
+2,13.0,Southampton,Unknown,Medium,Died
+1,30.0,Southampton,B,High,Survived
+3,23.45,Southampton,Unknown,High,Died
+1,30.0,Cherbourg,C,High,Survived
+3,7.75,Queenstown,Unknown,Low,Died
